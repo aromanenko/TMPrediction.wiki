@@ -6,21 +6,8 @@
 
 ## Основные разделы
 
-### План проекта
-### Meeting Minutes
+### [План проекта](https://github.com/aromanenko/TMPrediction/wiki/%D0%9F%D0%BB%D0%B0%D0%BD-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0)
+### [Meeting Minutes](https://github.com/aromanenko/TMPrediction/wiki/Meetin-Minutes)
 ### [Backlog](https://github.com/users/aromanenko/projects/1#column-11940651)
 ### [Literature](https://github.com/aromanenko/TMPrediction/wiki/Literature)
-
-## Место: конф-колл; Дата: 10.12.2020
- * Info:
-   * Как рассчитывается выигрыш человека
-   * k1 - коэффициент на выигрыш первого игрока
-   * k2 - коэффициент на выигрыш второго игрока
-   * s1 - ставка на выигрыш первого игрока
-   * s2 - ставка на выигрыш второго игрока
-   * q - флаг того, что выиграл первый игрок (0-проиграл или 1-выиграл)
-          
-  > > > _Income = k<sub>1</sub> * s_1\cdotq+k2s2(1-q)_
-Cost = s1+s2
-ROI = (Income-Cost) = k1s1q+k2s2(1-q) -s1-s2  
 
