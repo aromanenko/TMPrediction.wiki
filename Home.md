@@ -8,8 +8,8 @@
 
 ### План проекта
 ### Meeting Minutes
-### Backlog
-### Literature
+### [Backlog](https://github.com/users/aromanenko/projects/1#column-11940651)
+### [Literature](https://github.com/aromanenko/TMPrediction/wiki/Literature)
 
 ## Место: конф-колл; Дата: 10.12.2020
  * Info:
